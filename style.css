@@ -426,3 +426,488 @@ font-size:30px;
 }
 
 }
+
+/* =================================
+   SCRIPT.JS - PART 2
+   HEARTS, FIREFLIES & SHOOTING STARS
+================================= */
+
+
+/* =================================
+   FLOATING HEARTS
+================================= */
+
+function createHeart(){
+
+    const heart = document.createElement("div");
+
+    heart.innerHTML = "❤️";
+
+    heart.className = "heart";
+
+
+    heart.style.left =
+    Math.random()*100 + "vw";
+
+
+    heart.style.fontSize =
+    (Math.random()*20 + 15) + "px";
+
+
+    heart.style.animationDuration =
+    (Math.random()*5 + 5) + "s";
+
+
+    document.body.appendChild(heart);
+
+
+    setTimeout(()=>{
+
+        heart.remove();
+
+    },10000);
+
+}
+
+
+setInterval(
+createHeart,
+500
+);
+
+
+
+
+
+/* =================================
+   FIREFLIES
+================================= */
+
+
+function createFirefly(){
+
+    const firefly =
+    document.createElement("div");
+
+
+    firefly.className =
+    "firefly";
+
+
+    firefly.style.left =
+    Math.random()*100+"vw";
+
+
+    firefly.style.top =
+    Math.random()*100+"vh";
+
+
+    firefly.style.animationDuration =
+    (Math.random()*4+3)+"s";
+
+
+    document.body.appendChild(
+        firefly
+    );
+
+
+    setTimeout(()=>{
+
+        firefly.remove();
+
+    },7000);
+
+}
+
+
+
+setInterval(
+createFirefly,
+300
+);
+
+
+
+
+
+/* =================================
+   SHOOTING STARS
+================================= */
+
+
+function shootingStar(){
+
+    const star =
+    document.createElement("div");
+
+
+    star.className =
+    "shooting-star";
+
+
+    star.style.top =
+    Math.random()*40+"vh";
+
+
+    star.style.left =
+    Math.random()*100+"vw";
+
+
+    document.body.appendChild(
+        star
+    );
+
+
+    setTimeout(()=>{
+
+        star.remove();
+
+    },1500);
+
+}
+
+
+
+setInterval(
+shootingStar,
+4000
+);
+
+
+
+
+
+/* =================================
+   SCROLL REVEAL ANIMATION
+================================= */
+
+
+const sections =
+document.querySelectorAll("section");
+
+
+const observer =
+new IntersectionObserver(
+
+(entries)=>{
+
+
+entries.forEach(entry=>{
+
+
+if(entry.isIntersecting){
+
+
+gsap.from(
+entry.target,
+{
+
+opacity:0,
+
+y:80,
+
+duration:1.2,
+
+ease:"power3.out"
+
+});
+
+
+}
+
+
+});
+
+
+},
+
+{
+
+threshold:0.2
+
+}
+
+);
+
+
+
+sections.forEach(section=>{
+
+observer.observe(section);
+
+});
+
+
+
+
+
+/* =================================
+   CLICK HEART SURPRISE
+================================= */
+
+
+document.addEventListener(
+"click",
+(e)=>{
+
+
+const sparkle =
+document.createElement("div");
+
+
+sparkle.className =
+"sparkle";
+
+
+sparkle.style.left =
+e.clientX+"px";
+
+
+sparkle.style.top =
+e.clientY+"px";
+
+
+document.body.appendChild(
+sparkle
+);
+
+
+
+setTimeout(()=>{
+
+sparkle.remove();
+
+},1000);
+
+
+
+});
+
+   /* =================================
+   SCRIPT.JS - PART 3
+   CONFETTI, FINAL SURPRISES & EFFECTS
+================================= */
+
+
+/* =================================
+   BIRTHDAY CONFETTI
+================================= */
+
+
+function createConfetti(){
+
+    const confetti =
+    document.createElement("div");
+
+
+    confetti.className =
+    "confetti";
+
+
+    confetti.innerHTML =
+    ["💜","💖","✨","⭐","🌸"]
+    [Math.floor(Math.random()*5)];
+
+
+    confetti.style.left =
+    Math.random()*100+"vw";
+
+
+    confetti.style.fontSize =
+    (Math.random()*20+15)+"px";
+
+
+    confetti.style.animationDuration =
+    (Math.random()*3+2)+"s";
+
+
+    document.body.appendChild(
+        confetti
+    );
+
+
+    setTimeout(()=>{
+
+        confetti.remove();
+
+    },5000);
+
+}
+
+
+
+
+function celebration(){
+
+    for(let i=0;i<80;i++){
+
+        setTimeout(
+        createConfetti,
+        i*40
+        );
+
+    }
+
+}
+
+
+
+
+
+/* =================================
+   TRIGGER CONFETTI AT END
+================================= */
+
+
+const ending =
+document.querySelector(".ending");
+
+
+const endObserver =
+new IntersectionObserver(
+
+(entries)=>{
+
+
+entries.forEach(entry=>{
+
+
+if(entry.isIntersecting){
+
+    celebration();
+
+    endObserver.disconnect();
+
+}
+
+
+});
+
+
+},
+
+{
+
+threshold:0.5
+
+}
+
+);
+
+
+
+endObserver.observe(
+ending
+);
+
+
+
+
+
+/* =================================
+   LETTER GLOW EFFECT
+================================= */
+
+
+const letter =
+document.querySelector(".letter");
+
+
+letter.addEventListener(
+"click",
+()=>{
+
+
+letter.style.transform =
+"scale(1.03)";
+
+
+letter.style.boxShadow =
+"0 0 60px rgba(255,150,255,.8)";
+
+
+setTimeout(()=>{
+
+
+letter.style.transform =
+"scale(1)";
+
+
+letter.style.boxShadow =
+"0 0 30px rgba(255,180,255,.2)";
+
+
+},600);
+
+
+});
+
+
+
+
+
+/* =================================
+   SMOOTH BUTTON CLICK EFFECT
+================================= */
+
+
+document.querySelectorAll("a")
+.forEach(button=>{
+
+
+button.addEventListener(
+"click",
+()=>{
+
+
+button.style.transform =
+"scale(.9)";
+
+
+setTimeout(()=>{
+
+
+button.style.transform =
+"scale(1)";
+
+
+},200);
+
+
+});
+
+
+});
+
+
+
+
+
+/* =================================
+   FINAL MESSAGE ANIMATION
+================================= */
+
+
+gsap.from(
+".ending h2",
+{
+
+scrollTrigger:".ending",
+
+opacity:0,
+
+scale:0.5,
+
+duration:2
+
+});
+
+
+/* =================================
+   CONSOLE MESSAGE
+================================= */
+
+
+console.log(
+"❤️ A special birthday universe created for Zua by Shareef Insaan ❤️"
+);
