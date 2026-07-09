@@ -1,159 +1,869 @@
+ 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Happy Birthday Zua ❤️</title>
+<title>Zua's Universe ❤️</title>
 
 <link rel="stylesheet" href="style.css">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
-<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 
 </head>
 
+
 <body>
 
-<canvas id="bg"></canvas>
 
-<div class="overlay"></div>
+<!-- 3D SPACE BACKGROUND -->
 
-<header>
+<canvas id="space"></canvas>
 
-<h1 class="title">
+
+<div class="stars-overlay"></div>
+
+
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="backgroundMusic" loop>
+
+<source src="assets/music.mp3" type="audio/mpeg">
+
+</audio>
+
+
+
+
+
+<!-- OPENING UNIVERSE -->
+
+<section class="hero">
+
+
+<div class="hero-content">
+
+
+<div class="moon"></div>
+
+
+<h1>
+
 Happy Birthday
+
+<br>
+
 <span>Zua ❤️</span>
+
 </h1>
 
-<p class="subtitle">
-A little universe made just for you...
+
+<p>
+
+A small universe created with love, just for you.
+
 </p>
 
-<a href="#gallery" class="startBtn">
-Open Our Memories
-</a>
 
-</header>
 
-<section id="gallery">
+<div class="swipe-guide">
 
-<h2>Our Memories 📸</h2>
-
-<div class="cards">
-
-<div class="card">
-<img src="assets/photo1.jpg">
+<div class="swipe-arrow">
+↓
 </div>
 
-<div class="card">
-<img src="assets/photo2.jpg">
-</div>
+<p>
+Swipe up to enter our little universe
+</p>
 
-<div class="card">
-<img src="assets/photo3.jpg">
-</div>
 
 </div>
+
+
+</div>
+
 
 </section>
 
-<section class="videoSection">
 
-<h2>Our Favourite Moment 🎥</h2>
+
+
+
+
+
+<!-- INTRO MEMORY -->
+
+
+<section class="intro-section">
+
+
+<div class="glass-card">
+
+
+<h2>
+Welcome Zua 💜
+</h2>
+
+
+<p>
+
+Every person has a story.
+
+This is a tiny collection of moments, feelings and memories made especially for you.
+
+Scroll slowly and explore.
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- MEMORY GALLERY -->
+
+
+<section class="memory-section">
+
+
+<h2>
+Our Memories 📸
+</h2>
+
+
+
+<div class="photo-stage">
+
+
+
+<div class="photo-card card-one">
+
+
+<div class="corner-glow"></div>
+
+
+<img src="assets/photo1.jpg">
+
+
+<div class="photo-text">
+
+<h3>
+A Beautiful Memory
+</h3>
+
+<p>
+A moment I will always remember.
+</p>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="photo-card card-two">
+
+
+<div class="corner-glow"></div>
+
+
+<img src="assets/photo2.jpg">
+
+
+<div class="photo-text">
+
+<h3>
+A Special Smile
+</h3>
+
+<p>
+Something worth keeping forever.
+</p>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="photo-card card-three">
+
+
+<div class="corner-glow"></div>
+
+
+<img src="assets/photo3.jpg">
+
+
+<div class="photo-text">
+
+<h3>
+Our Little Chapter
+</h3>
+
+<p>
+A memory close to my heart.
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- CINEMA SECTION -->
+
+
+<section class="cinema-section">
+
+
+<h2>
+Our Moments 🎥
+</h2>
+
+
+
+<div class="movie-stage">
+
+
+
+<div class="movie-poster left-video">
+
+
+<div class="poster-light"></div>
+
 
 <video controls>
 
-<source src="assets/video.mp4" type="video/mp4">
+<source src="assets/video1.mp4">
 
 </video>
 
+
+<h3>
+Memory Film One
+</h3>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="movie-poster right-video">
+
+
+<div class="poster-light"></div>
+
+
+<video controls>
+
+<source src="assets/video2.mp4">
+
+</video>
+
+
+<h3>
+Memory Film Two
+</h3>
+
+
+</div>
+
+
+
+
+</div>
+
+
 </section>
 
-<section class="voice">
+  <!-- ===============================
+     VOICE MESSAGE SECTION
+================================ -->
 
-<h2>A Message From Me ❤️</h2>
 
-<audio controls>
+<section class="voice-section">
+
+
+<div class="section-title">
+
+<h2>
+A Message From My Heart 🎧
+</h2>
+
+<p>
+A small voice, only for you.
+</p>
+
+</div>
+
+
+
+<div class="cd-player">
+
+
+<div class="album-cover">
+
+
+<div class="cd-disc">
+
+<div class="cd-hole"></div>
+
+</div>
+
+
+</div>
+
+
+
+<button id="voiceButton">
+
+▶
+
+</button>
+
+
+
+<audio id="voiceMessage">
 
 <source src="assets/voice.mp3" type="audio/mpeg">
 
 </audio>
 
+
+
+<div class="track-info">
+
+<h3>
+A Special Message
+</h3>
+
+<p>
+Recorded with love ❤️
+</p>
+
+</div>
+
+
+</div>
+
+
 </section>
 
-<section class="letter">
 
-<h2>To My Dearest Zua 💜</h2>
+
+
+
+
+
+
+
+<!-- ===============================
+     REASONS SECTION
+================================ -->
+
+
+<section class="reasons-section">
+
+
+<h2>
+Little Things I Adore About You 💜
+</h2>
+
+
+
+<div class="reason-container">
+
+
+
+<div class="reason-card">
+
+<span>
+01
+</span>
+
+<h3>
+Your Smile
+</h3>
+
+<p>
+A simple smile from you can make an ordinary day feel special.
+</p>
+
+</div>
+
+
+
+
+
+<div class="reason-card">
+
+<span>
+02
+</span>
+
+<h3>
+Your Presence
+</h3>
+
+<p>
+The way you make moments feel more meaningful.
+</p>
+
+</div>
+
+
+
+
+
+
+
+<div class="reason-card">
+
+<span>
+03
+</span>
+
+<h3>
+Your Heart
+</h3>
+
+<p>
+Your kindness and the little things that make you unique.
+</p>
+
+</div>
+
+
+
+
+
+
+
+<div class="reason-card">
+
+<span>
+04
+</span>
+
+<h3>
+Our Memories
+</h3>
+
+<p>
+Every small moment becomes something worth remembering.
+</p>
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ===============================
+     LOVE LETTER SECTION
+================================ -->
+
+
+<section class="letter-section">
+
+
+
+<div class="envelope">
+
+
+<div class="letter-paper">
+
+
+
+<h2>
+Dear Zua ❤️
+</h2>
+
+
 
 <p>
 
-Happy Birthday, my love.
 
-You are one of the most beautiful parts of my life.
-Every smile of yours makes my day brighter.
+Happy Birthday.
 
-Thank you for being yourself.
 
-May Allah bless you with happiness, peace, good health and endless smiles.
+<br><br>
 
-No matter where life takes us,
-I'll always pray for your happiness.
 
-Happy Birthday once again.
+Some people come into life quietly, but slowly become someone very special.
 
-Love,
 
-<strong>Shareef Insaan ❤️</strong>
+<br><br>
+
+
+You are one of those beautiful parts of my journey that I will always value.
+
+
+<br><br>
+
+
+I hope your days are filled with happiness, your heart stays peaceful, and your dreams become reality.
+
+
+<br><br>
+
+
+Thank you for every smile, every conversation, every little memory and every moment that became special because of you.
+
+
+<br><br>
+
+
+On your special day, my biggest wish is that Allah blesses you with endless happiness, success, good health and everything beautiful you deserve.
+
+
+<br><br>
+
+
+Always keep that beautiful smile.
+
+
+<br><br>
+
+
+With lots of prayers and care,
+
+
+<br><br>
+
+
+<strong>
+Only Yours ❤️
+</strong>
+
 
 </p>
 
+
+
+</div>
+
+
+</div>
+
+
+
 </section>
 
-<section class="music">
 
-<button id="musicBtn">
 
-🎵 Play Background Music
+
+
+
+
+
+
+<!-- ===============================
+     DOES SHE LOVE ME SECTION
+================================ -->
+
+
+<section class="love-question-section">
+
+
+
+<div class="question-box">
+
+
+
+<h2>
+A Little Question ❤️
+</h2>
+
+
+
+<!-- PHOTO SPACE -->
+
+
+<div class="question-photo">
+
+
+<img src="assets/question-photo.jpg"
+alt="special memory">
+
+
+</div>
+
+
+
+
+
+<h3>
+Does she love me? 💜
+</h3>
+
+
+
+
+<div class="answer-buttons">
+
+
+<button id="yesButton">
+
+YES ❤️
 
 </button>
 
-<audio id="bgMusic" loop>
 
-<source src="assets/music.mp3">
 
-</audio>
+<button id="noButton">
+
+NO 💔
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- YES RESULT -->
+
+
+<div id="yesResult"
+class="result hidden">
+
+
+
+<img src="assets/yes-photo.jpg"
+alt="surprise">
+
+
+<h3>
+I knew it ❤️✨
+</h3>
+
+
+<p>
+Some feelings are written in the heart.
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- NO RESULT -->
+
+
+<div id="noResult"
+class="result hidden">
+
+
+<div class="broken-heart">
+
+💔
+
+</div>
+
+
+<h3>
+A little heartbreak...
+</h3>
+
+
+<p>
+But every beautiful memory still remains special.
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
 
 </section>
 
-<section class="ending">
+
+
+
+
+
+
+
+
+<!-- ===============================
+     FINAL SURPRISE AREA
+================================ -->
+
+
+<section class="surprise-section">
+
+
+
+<div class="surprise-box">
+
+
 
 <h2>
-
-You are my favourite person.
-
-Always.
-
-💜
-
+One Last Surprise 🌙
 </h2>
+
+
+
+<p>
+A little memory hidden here for you.
+</p>
+
+
+
+
+<div class="hidden-memory">
+
+
+<img src="assets/surprise-photo.jpg"
+alt="surprise memory">
+
+
+
+</div>
+
+
+
+<button id="openSurprise">
+
+Open Surprise ✨
+
+</button>
+
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ===============================
+     FINAL UNIVERSE ENDING
+================================ -->
+
+
+<section class="final-universe">
+
+
+
+<div class="moon-scene">
+
+
+<div class="moon">
+
+</div>
+
+
+
+<div class="final-message">
+
+
+<h2>
+No matter how big the universe is...
+</h2>
+
+
+<h1>
+You will always have a special place in mine ❤️
+</h1>
+
+
 
 <p>
 
-Thank you for existing.
+Made with love,
 
-Happy Birthday Zua.
+<br>
 
-🌙✨
+<strong>
+Only Yours ❤️
+</strong>
 
 </p>
 
+
+
+</div>
+
+
+
+</div>
+
+
+
 </section>
-
-<script src="script.js"></script>
-
-</body>
-</html>
